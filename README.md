@@ -75,3 +75,7 @@ To add a system, add an entry to `D` with its licence and links. To give it a pr
 ## Accessibility
 
 The page supports keyboard navigation with visible focus states, follows your device's light or dark setting, respects reduced-motion settings and works at phone width. If you find a barrier, please open an issue.
+
+## Licence
+
+The code is [MIT licensed](LICENSE), © 2026 Martin Reid. The design systems listed on the page belong to their owners and keep their own licences, names and logos.
