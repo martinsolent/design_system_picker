@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Design System Picker</title>
+<meta name="description" content="A narrated walkthrough of Design System Picker: browse open source design systems, preview them and copy a prompt for your prototype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f6f8fa;--panel:#ffffff;--ink:#1f2328;--muted:#59636e;--line:#d1d9e0;--accent:#0969da;--on:#ffffff}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#161b22;--ink:#e6edf3;--muted:#9198a1;--line:#3d444d;--accent:#4493f8;--on:#0d1117}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:32px 16px 48px}
+h1{margin:0 0 8px;font-size:2rem;line-height:1.2}
+h2{font-size:1.25rem;margin:32px 0 8px}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+.links a{padding:8px 16px;border:1px solid var(--line);border-radius:8px;background:var(--panel);text-decoration:none;font-weight:600}
+.links a.go{background:var(--accent);border-color:var(--accent);color:var(--on)}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid var(--line);border-radius:10px;background:#000}
+details{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+summary{cursor:pointer;font-weight:600}
+details p:first-of-type{margin-top:12px}
+ol{padding-left:22px}
+footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Design System Picker</h1>
+<p>A single page for comparing open source design systems on the same sample screen, then copying a prompt that tells your AI tool to build a prototype with the one you chose. It runs in your browser.</p>
+<nav class="links" aria-label="Project links">
+<a class="go" href="index.html">Open the picker</a>
+<a href="https://github.com/martinsolent/design_system_picker">Back to the GitHub repository</a>
+</nav>
+
+<h2>Video walkthrough</h2>
+<video controls preload="metadata" playsinline poster="media/poster.jpg">
+<source src="media/walkthrough.mp4" type="video/mp4">
+<track kind="captions" src="media/walkthrough.vtt" srclang="en-GB" label="English">
+Your browser can't play this video. <a href="media/walkthrough.mp4">Download the walkthrough</a>.
+</video>
+<details>
+<summary>Read the transcript</summary>
+<p>This is Design System Picker.</p>
+<p>It puts 105 open source design systems on one page, so you can compare them before you start a prototype.</p>
+<p>First, find a system.</p>
+<p>You can search by name or licence, or use the filters.</p>
+<p>Plain HTML shows the ones that are easiest to use in a single file.</p>
+<p>Choose a system, and the sample study planner is restyled in its colours, fonts and shapes.</p>
+<p>Here is Carbon, from IBM.</p>
+<p>And here is Material Design 3, from Google.</p>
+<p>Switch between light and dark to check both themes.</p>
+<p>You can also swap the wide view for a phone width.</p>
+<p>Above the preview you can see who makes the system, its licence and what it&#x27;s good for, with links to the official docs and the source code.</p>
+<p>Further down are the design tokens.</p>
+<p>Select a colour to copy its value.</p>
+<p>The contrast check shows whether the text colours pass WCAG AA.</p>
+<p>Under Build with it, describe your app in a sentence.</p>
+<p>The page writes a prompt that names the design system, its tokens and the accessibility rules.</p>
+<p>Select Copy, and paste the prompt into Claude or another AI tool.</p>
+<p>If you only want the tokens, switch to CSS variables.</p>
+<p>The previews are approximations, so check the official documentation and the current licence before you publish.</p>
+<p>Now pick a system and start building.</p>
+</details>
+
+<h2>How to use it</h2>
+<ol>
+<li>Search by name or licence, or filter the list.</li>
+<li>Select a system to restyle the sample screen. Try light and dark, and phone and wide.</li>
+<li>Read who makes it, its licence and what it's good for.</li>
+<li>Check the design tokens and their contrast results.</li>
+<li>Describe what you're building, then copy the prompt or the CSS variables.</li>
+<li>Paste the prompt into Claude or another AI tool.</li>
+</ol>
+
+<h2>Before you publish anything</h2>
+<p>The previews are approximations and the token values are a starting point. Check them against each system's official documentation, and read its current licence.</p>
+
+<footer>The code is <a href="https://github.com/martinsolent/design_system_picker/blob/main/LICENSE">MIT licensed</a>, © 2026 Martin Reid. The design systems belong to their owners.</footer>
+</main>
+</body>
+</html>

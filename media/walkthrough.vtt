@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00.300 --> 00:02.142
+This is Design System Picker.
+
+00:02.142 --> 00:08.812
+It puts 105 open source design systems on one page, so you can compare them before you start a prototype.
+
+00:09.700 --> 00:11.050
+First, find a system.
+
+00:11.050 --> 00:14.523
+You can search by name or licence, or use the filters.
+
+00:14.523 --> 00:18.831
+Plain HTML shows the ones that are easiest to use in a single file.
+
+00:19.733 --> 00:25.203
+Choose a system, and the sample study planner is restyled in its colours, fonts and shapes.
+
+00:25.203 --> 00:26.706
+Here is Carbon, from IBM.
+
+00:26.706 --> 00:29.291
+And here is Material Design 3, from Google.
+
+00:30.200 --> 00:32.936
+Switch between light and dark to check both themes.
+
+00:32.936 --> 00:35.619
+You can also swap the wide view for a phone width.
+
+00:36.533 --> 00:43.723
+Above the preview you can see who makes the system, its licence and what it's good for, with links to the official docs and the source code.
+
+00:44.633 --> 00:46.930
+Further down are the design tokens.
+
+00:46.930 --> 00:49.161
+Select a colour to copy its value.
+
+00:49.161 --> 00:53.295
+The contrast check shows whether the text colours pass WCAG AA.
+
+00:54.200 --> 00:57.131
+Under Build with it, describe your app in a sentence.
+
+00:57.131 --> 01:02.328
+The page writes a prompt that names the design system, its tokens and the accessibility rules.
+
+01:03.233 --> 01:07.276
+Select Copy, and paste the prompt into Claude or another AI tool.
+
+01:07.276 --> 01:10.572
+If you only want the tokens, switch to CSS variables.
+
+01:11.467 --> 01:17.849
+The previews are approximations, so check the official documentation and the current licence before you publish.
+
+01:17.849 --> 01:19.957
+Now pick a system and start building.

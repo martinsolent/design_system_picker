@@ -1,5 +1,9 @@
 # Design System Picker
 
+[![Design System Picker showing the list of design systems, the details for Material Design 3 and a sample study planner screen](media/screenshot.png)](https://martinsolent.github.io/design_system_picker/)
+
+**[Open the picker](https://martinsolent.github.io/design_system_picker/)** · **[About, with video walkthrough](https://martinsolent.github.io/design_system_picker/about.html)**
+
 A single web page for browsing open source design systems, previewing their look on the same sample screen, and copying a ready-made prompt for building a prototype with an AI coding tool.
 
 It's for anyone picking a visual style for a prototype, whether they're vibe coding with an AI tool, doing user experience design, or just comparing design systems before choosing one.
